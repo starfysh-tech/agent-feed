@@ -94,5 +94,5 @@ npm run build  # Production build → dist/
 
 ## Requirements
 
-- Node.js >= 20
+- Node.js >= 22.14
 - An Anthropic API key (or Ollama / LM Studio)
